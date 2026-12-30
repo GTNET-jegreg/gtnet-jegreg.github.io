@@ -67,10 +67,11 @@
             }
         }
     </script>
-    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="manifest" href="/manifest.webmanifest">
     <meta name="theme-color" content="#1d4ed8">
-    <link rel="icon" href="icon-192.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="icon" href="/icon-192.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <style>[hidden]{display:none!important}</style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-600 selection:text-white">
 
@@ -88,9 +89,9 @@
             </a>
 
             <!-- Navigasi Desktop -->
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+            <nav style="display:none" class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
                 <a href="#paket" class="hover:text-brand-600 transition-colors">Paket Internet</a>
-                <a href="#wilayah" class="hover:text-brand-600 transition-colors">Cover Wilayah</a>
+                <a href="#wilayah" class="hover:text-brand-600 transition-colors">Jangkauan Wilayah</a>
                 <a href="#daftar" class="hover:text-brand-600 transition-colors">Daftar Sekarang</a>
                 <a href="#pengumuman" class="hover:text-brand-600 transition-colors">Pengumuman</a>
                 <a href="#kecepatan" class="hover:text-brand-600 transition-colors">Cek Kecepatan</a>
@@ -120,18 +121,33 @@
         </div>
 
         <!-- Dropdown Navigasi Mobile -->
-        <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 shadow-lg">
-            <a href="#paket" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Paket Internet</a>
-            <a href="#wilayah" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Cover Wilayah</a>
-            <a href="#daftar" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Daftar Sekarang</a>
-            <a href="#pengumuman" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Pengumuman</a>
-            <a href="#kecepatan" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Cek Kecepatan</a>
-            <a href="#panduan" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Panduan Cepat</a>
-            <a href="#lapor" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Lapor Gangguan</a>
-            <a href="#bayar" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Pembayaran</a>
-            <a href="#sandi" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100">Ganti Sandi WiFi</a>
-        </div>
+        <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-4 shadow-lg">
+<div class="grid grid-cols-3 gap-4">
+<a href="#paket" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📶</span>Paket Internet</a>
+<a href="#wilayah" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📍</span>Jangkauan Wilayah</a>
+<a href="#daftar" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📝</span>Daftar</a>
+<a href="#pengumuman" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📢</span>Pengumuman</a>
+<a href="#kecepatan" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">🚀</span>Cek Kecepatan</a>
+<a href="#panduan" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📘</span>Panduan</a>
+<a href="#lapor" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">🛠️</span>Lapor Gangguan</a>
+<a href="#bayar" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">💳</span>Pembayaran</a>
+<a href="#sandi" class="mobile-nav-link flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">🔑</span>Sandi WiFi</a>
+</div>
+</div>
     </header>
+
+    <section id="pengumuman" class="py-6 bg-slate-50 scroll-mt-16">
+        <div class="max-w-xl mx-auto px-4">
+            <h2 class="text-2xl font-extrabold text-slate-900">Pengumuman</h2>
+            <p id="infoTeks" class="mt-3 p-4 rounded-xl bg-amber-50 border border-amber-200 text-slate-700 whitespace-pre-line">Memuat pengumuman...</p>
+            <img id="infoFoto" hidden alt="Foto pengumuman GT-NET" class="mt-4 w-full rounded-xl">
+            <video id="videoLokal" hidden controls playsinline preload="metadata" class="mt-4 mx-auto w-full max-w-xs aspect-[9/16] bg-black rounded-xl"></video>
+            <iframe id="infoVideo" hidden title="Video pengumuman GT-NET" class="mt-4 w-full aspect-video rounded-xl" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>
+            <p id="sel7" hidden class="mt-4 p-4 rounded-xl border text-slate-700 whitespace-pre-line bg-slate-100 border-slate-200"></p>
+            <p id="sel8" hidden class="mt-4 p-4 rounded-xl border text-slate-700 whitespace-pre-line bg-slate-100 border-slate-200"></p>
+            <a id="sel9" hidden target="_blank" rel="noopener" class="mt-4 block text-center px-4 py-3 rounded-xl bg-wa-600 text-white font-semibold">Gabung grup WhatsApp pelanggan</a>
+        </div>
+    </section>
     <p id="sel10" hidden role="alert" class="px-4 py-3 bg-red-600 text-white text-center font-semibold whitespace-pre-line"></p>
 
     <!-- ======================== HERO SECTION ======================== -->
@@ -150,7 +166,7 @@
 
             <!-- Subheadline -->
             <p class="mt-5 text-base sm:text-lg text-indigo-100/90 max-w-2xl mx-auto leading-relaxed">
-                Koneksi fiber optik handal untuk belajar online, kerja dari rumah, streaming HD, hingga gaming tanpa ribet. Harga jujur, layanan lokal responsif.
+                Koneksi fiber optik andal untuk belajar online, kerja dari rumah, streaming HD, hingga gaming tanpa ribet. Harga jujur, layanan lokal responsif.
             </p>
 
             <!-- Highlight Keunggulan -->
@@ -204,6 +220,18 @@
             </div>
         </div>
     </section>
+
+    <nav aria-label="Menu fitur" class="max-w-xl mx-auto px-4 py-8 grid grid-cols-3 gap-4">
+<a href="#paket" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📶</span>Paket Internet</a>
+<a href="#wilayah" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📍</span>Jangkauan Wilayah</a>
+<a href="#daftar" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📝</span>Daftar</a>
+<a href="#pengumuman" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📢</span>Pengumuman</a>
+<a href="#kecepatan" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">🚀</span>Cek Kecepatan</a>
+<a href="#panduan" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">📘</span>Panduan</a>
+<a href="#lapor" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">🛠️</span>Lapor Gangguan</a>
+<a href="#bayar" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">💳</span>Pembayaran</a>
+<a href="#sandi" class="ikon-fitur flex flex-col items-center gap-1 text-center text-xs font-medium text-slate-700"><span aria-hidden="true" class="flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 border border-slate-200 text-3xl">🔑</span>Sandi WiFi</a>
+</nav>
 
     <!-- ======================== PAKET INTERNET ======================== -->
     <section id="paket" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -337,8 +365,18 @@
 
         <!-- Catatan Transparan -->
         <p class="mt-8 text-center text-xs sm:text-sm text-slate-500 max-w-3xl mx-auto leading-relaxed">
-            *Catatan: Pemasangan menyesuaikan ketersediaan port ODP terdekat di lokasi Anda. Layanan menerapkan kebijakan penggunaan wajar (<em>fair usage policy</em>) untuk menjaga kestabilan kualitas jaringan seluruh pelanggan.
+            *Catatan: Pemasangan menyesuaikan ketersediaan jaringan di dekat rumah Anda. Layanan menerapkan kebijakan penggunaan wajar (<em>fair usage policy</em>) untuk menjaga kestabilan kualitas jaringan seluruh pelanggan.
         </p>
+    </section>
+
+    <section id="naik-paket" class="py-16 bg-white scroll-mt-16">
+        <div class="max-w-xl mx-auto px-4">
+<h3 class="text-2xl font-extrabold text-slate-900">Naik paket</h3>
+<form class="wa-form mt-3 space-y-3" data-judul="Permintaan Naik Paket"><input name="Nama" required placeholder="Nama pelanggan" aria-label="Nama pelanggan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white">
+<select name="Dusun" required aria-label="Dusun" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih dusun</option><option>Ds. Jegreg</option><option>Dsn. Jati Tengah</option><option>Dsn. Jati Sari</option><option>Dsn. Calonan</option><option>Dsn. Samben</option><option>Dsn. Kampak</option><option>Dsn. Bajul</option><option>Dsn. Terban</option><option>Dsn. Parengan</option><option>Dsn. Kelor</option><option>Dsn. Medalem</option><option>Dsn. Balong</option><option>Lainnya</option></select>
+<select name="Paket yang diinginkan" required aria-label="Paket yang diinginkan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">-- Pilih Paket Internet --</option><option value="Paket 10 Mbps (Rp 100.000/bulan)">Paket 10 Mbps — Rp 100.000/bulan</option><option value="Paket 30 Mbps (Rp 200.000/bulan)">Paket 30 Mbps — Rp 200.000/bulan (Populer)</option><option value="Paket 50 Mbps (Rp 300.000/bulan)">Paket 50 Mbps — Rp 300.000/bulan</option></select>
+<button type="submit" class="w-full px-4 py-3 rounded-xl bg-wa-600 text-white font-semibold">Minta naik paket lewat WhatsApp</button></form>
+        </div>
     </section>
 
     <!-- ======================== COVER WILAYAH (GOOGLE MAPS) ======================== -->
@@ -346,7 +384,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-sm font-semibold uppercase tracking-wider text-brand-600">Jangkauan Layanan</span>
-                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">Cover Wilayah GT-NET</h2>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900">Jangkauan Wilayah GT-NET</h2>
                 <p class="mt-3 text-slate-600">Pilih dusun atau desa di bawah ini untuk melihat lokasi jangkauan layanan kami di Google Maps:</p>
             </div>
 
@@ -445,7 +483,7 @@
                 <div class="relative w-full h-[380px] sm:h-[460px] bg-slate-200">
                     <iframe
                         id="coverageMapFrame"
-                        title="Peta Cover Wilayah GT-NET Ds. Jegreg, Modo, Lamongan"
+                        title="Peta Jangkauan Wilayah GT-NET Ds. Jegreg, Modo, Lamongan"
                         src="https://maps.google.com/maps?q=Jegreg,%20Modo,%20Lamongan,%20East%20Java&t=&z=14&ie=UTF8&iwloc=&output=embed"
                         class="w-full h-full border-0"
                         loading="lazy"
@@ -456,35 +494,19 @@
             </div>
 
             <div class="mt-8 p-4 rounded-2xl bg-indigo-50 border border-indigo-100 text-center text-xs sm:text-sm text-indigo-900">
-                <strong>Catatan Cek Jaringan:</strong> Ketersediaan pemasangan tetap menyesuaikan jarak tarik kabel dan kapasitas port ODP terdekat dari titik rumah Anda. Tim kami siap melakukan survei gratis!
+                <strong>Catatan Cek Jaringan:</strong> Ketersediaan pemasangan tetap menyesuaikan jarak tarik kabel dan ketersediaan jaringan di dekat rumah Anda. Tim kami siap melakukan survei gratis!
             </div>
         </div>
     </section>
 
     <!-- ======================== FORMULIR PENDAFTARAN ======================== -->
-    <section id="pengumuman" class="py-16 bg-slate-50 scroll-mt-16">
-        <div class="max-w-xl mx-auto px-4">
-            <h2 class="text-2xl font-extrabold text-slate-900">Pengumuman</h2>
-            <p id="infoTeks" class="mt-3 p-4 rounded-xl bg-amber-50 border border-amber-200 text-slate-700 whitespace-pre-line">Memuat pengumuman...</p>
-            <img id="infoFoto" hidden alt="Foto pengumuman GT-NET" class="mt-4 w-full rounded-xl">
-            <video id="videoLokal" hidden controls playsinline preload="metadata" class="mt-4 w-full aspect-[9/16] bg-black rounded-xl"></video>
-            <iframe id="infoVideo" hidden title="Video pengumuman GT-NET" class="mt-4 w-full aspect-video rounded-xl" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>
-            <p id="sel7" hidden class="mt-4 p-4 rounded-xl border text-slate-700 whitespace-pre-line bg-slate-100 border-slate-200"></p>
-            <p id="sel8" hidden class="mt-4 p-4 rounded-xl border text-slate-700 whitespace-pre-line bg-slate-100 border-slate-200"></p>
-            <a id="sel9" hidden target="_blank" rel="noopener" class="mt-4 block text-center px-4 py-3 rounded-xl bg-wa-600 text-white font-semibold">Gabung grup WhatsApp pelanggan</a>
-        </div>
-    </section>
+    
 
     <section id="kecepatan" class="py-16 bg-white scroll-mt-16">
         <div class="max-w-xl mx-auto px-4">
             <h2 class="text-2xl font-extrabold text-slate-900">Cek kecepatan</h2>
 <p class="mt-2 text-slate-600">Sambungkan ke WiFi GT-NET, dekatkan HP ke modem, lalu mulai tes.</p>
 <a href="https://fast.com" target="_blank" rel="noopener" class="mt-4 block text-center px-4 py-3 rounded-xl bg-brand-600 text-white font-semibold">Cek kecepatan internet</a>
-<h3 class="mt-8 font-bold">Naik paket</h3>
-<form class="wa-form mt-3 space-y-3" data-judul="Permintaan Naik Paket"><input name="Nama" required placeholder="Nama pelanggan" aria-label="Nama pelanggan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white">
-<select name="Dusun" required aria-label="Dusun" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih dusun</option><option>Dsn. Jati Tengah</option><option>Dsn. Jati Sari</option><option>Dsn. Calonan</option><option>Dsn. Samben</option><option>Dsn. Kampak</option><option>Dsn. Bajul</option><option>Dsn. Terban</option><option>Dsn. Parengan</option><option>Dsn. Kelor</option><option>Dsn. Medalem</option><option>Dsn. Balong</option><option>Lainnya</option></select>
-<select name="Paket yang diinginkan" required aria-label="Paket yang diinginkan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">-- Pilih Paket Internet --</option><option value="Paket 10 Mbps (Rp 100.000/bulan)">Paket 10 Mbps — Rp 100.000/bulan</option><option value="Paket 30 Mbps (Rp 200.000/bulan)">Paket 30 Mbps — Rp 200.000/bulan (Populer)</option><option value="Paket 50 Mbps (Rp 300.000/bulan)">Paket 50 Mbps — Rp 300.000/bulan</option></select>
-<button type="submit" class="w-full px-4 py-3 rounded-xl bg-wa-600 text-white font-semibold">Minta naik paket lewat WhatsApp</button></form>
         </div>
     </section>
 
@@ -502,7 +524,7 @@
         <div class="max-w-xl mx-auto px-4">
             <h2 class="text-2xl font-extrabold text-slate-900">Lapor gangguan</h2>
 <form class="wa-form mt-4 space-y-3" data-judul="Lapor Gangguan"><input name="Nama" required placeholder="Nama pelanggan" aria-label="Nama pelanggan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white">
-<select name="Dusun" required aria-label="Dusun" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih dusun</option><option>Dsn. Jati Tengah</option><option>Dsn. Jati Sari</option><option>Dsn. Calonan</option><option>Dsn. Samben</option><option>Dsn. Kampak</option><option>Dsn. Bajul</option><option>Dsn. Terban</option><option>Dsn. Parengan</option><option>Dsn. Kelor</option><option>Dsn. Medalem</option><option>Dsn. Balong</option><option>Lainnya</option></select>
+<select name="Dusun" required aria-label="Dusun" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih dusun</option><option>Ds. Jegreg</option><option>Dsn. Jati Tengah</option><option>Dsn. Jati Sari</option><option>Dsn. Calonan</option><option>Dsn. Samben</option><option>Dsn. Kampak</option><option>Dsn. Bajul</option><option>Dsn. Terban</option><option>Dsn. Parengan</option><option>Dsn. Kelor</option><option>Dsn. Medalem</option><option>Dsn. Balong</option><option>Lainnya</option></select>
 <select name="Keluhan" required aria-label="Keluhan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih keluhan</option><option>Internet mati total</option><option>Internet lemot</option><option>Sering putus</option><option>Lampu LOS merah</option><option>Lupa sandi WiFi</option></select>
 <textarea name="Keterangan" rows="3" placeholder="Keterangan tambahan" aria-label="Keterangan tambahan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"></textarea>
 <button type="submit" class="w-full px-4 py-3 rounded-xl bg-wa-600 text-white font-semibold">Kirim laporan lewat WhatsApp</button></form>
@@ -520,9 +542,9 @@
 </figure>
 <p id="sel5" hidden class="mt-4 p-4 rounded-xl border bg-emerald-50 border-emerald-200 text-slate-800 font-semibold whitespace-pre-line select-all"></p>
 <form class="wa-form mt-4 space-y-3" data-judul="Konfirmasi Pembayaran"><input name="Nama" required placeholder="Nama pelanggan" aria-label="Nama pelanggan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white">
-<select name="Dusun" required aria-label="Dusun" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih dusun</option><option>Dsn. Jati Tengah</option><option>Dsn. Jati Sari</option><option>Dsn. Calonan</option><option>Dsn. Samben</option><option>Dsn. Kampak</option><option>Dsn. Bajul</option><option>Dsn. Terban</option><option>Dsn. Parengan</option><option>Dsn. Kelor</option><option>Dsn. Medalem</option><option>Dsn. Balong</option><option>Lainnya</option></select>
+<select name="Dusun" required aria-label="Dusun" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih dusun</option><option>Ds. Jegreg</option><option>Dsn. Jati Tengah</option><option>Dsn. Jati Sari</option><option>Dsn. Calonan</option><option>Dsn. Samben</option><option>Dsn. Kampak</option><option>Dsn. Bajul</option><option>Dsn. Terban</option><option>Dsn. Parengan</option><option>Dsn. Kelor</option><option>Dsn. Medalem</option><option>Dsn. Balong</option><option>Lainnya</option></select>
 <input name="Bulan tagihan" type="month" required aria-label="Bulan tagihan" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white">
-<select name="Cara bayar" required aria-label="Cara bayar" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih cara bayar</option><option>Tunai</option><option>Transfer</option></select>
+<select name="Cara bayar" required aria-label="Cara bayar" class="w-full px-3 py-3 rounded-xl border border-slate-300 bg-white"><option value="">Pilih cara bayar</option><option>Tunai</option><option>Transfer</option><option>QRIS</option></select>
 <button type="submit" class="w-full px-4 py-3 rounded-xl bg-wa-600 text-white font-semibold">Kirim konfirmasi lewat WhatsApp</button></form>
         </div>
     </section>
@@ -669,7 +691,7 @@
                     <h3 class="text-sm font-bold uppercase tracking-wider text-white mb-3">Informasi</h3>
                     <ul class="space-y-2.5 text-sm text-slate-400">
                         <li><a href="#paket" class="hover:text-white transition-colors">Daftar Paket Internet</a></li>
-                        <li><a href="#wilayah" class="hover:text-white transition-colors">Cek Cover Wilayah</a></li>
+                        <li><a href="#wilayah" class="hover:text-white transition-colors">Cek Jangkauan Wilayah</a></li>
                         <li>
                             <button id="openTermsBtn" type="button" onclick="openModal()" class="hover:text-white transition-colors underline underline-offset-4">
                                 Syarat &amp; Ketentuan / Kebijakan Privasi
@@ -770,6 +792,7 @@
 
         // Pilih Paket dari Kartu -> Isi Form & Scroll Halus
         function selectPackage(packageName) {
+            if (window.bukaFitur) bukaFitur('daftar');
             const selectEl = document.getElementById('paketSelect');
             selectEl.value = packageName;
             const formSection = document.getElementById('daftar');
@@ -801,6 +824,7 @@
             }
 
             alertBox.classList.remove('hidden');
+            if (type === 'error') alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
 
         // Validasi & Kirim Formulir ke WhatsApp
@@ -843,7 +867,8 @@ Mohon info ketersediaan jaringan/ODP dan jadwal survei. Terima kasih!`;
             const targetNumber = window.nomorAdmin || '6285172408238';
             const waUrl = `https://wa.me/${targetNumber}?text=${encodeURIComponent(pesan)}`;
 
-            const win = window.open(waUrl, '_blank', 'noopener,noreferrer');
+            const win = window.open(waUrl, '_blank');
+            if (win) win.opener = null;
             if (!win || win.closed || typeof win.closed === 'undefined') {
                 showAlert(
                     'success',
@@ -894,7 +919,7 @@ Mohon info ketersediaan jaringan/ODP dan jadwal survei. Terima kasih!`;
     </script>
     <button id="installBtn" type="button" hidden class="fixed bottom-4 left-4 z-30 px-4 py-3 rounded-xl bg-brand-600 text-white text-sm font-semibold shadow-lg">Pasang aplikasi GT-NET</button>
     <script>
-        if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+        if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
         let installEvent;
         const installBtn = document.getElementById('installBtn');
         window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; installBtn.hidden = false; });
@@ -967,11 +992,14 @@ Mohon info ketersediaan jaringan/ODP dan jadwal survei. Terima kasih!`;
             const drive = link.startsWith('https://drive.google.com/') && (link.match(/\/d\/([\w-]+)/) || link.match(/[?&]id=([\w-]+)/));
             const src = yt ? `https://www.youtube.com/embed/${yt[1]}?playsinline=1` : drive ? `https://drive.google.com/file/d/${drive[1]}/preview` : '';
             videoLokal.hidden = !lokal;
-            if (lokal && !videoLokal.getAttribute('src')) videoLokal.setAttribute('src', 'video.mp4');
+            if (lokal && !videoLokal.getAttribute('src')) videoLokal.setAttribute('src', '/video.mp4');
             if (!lokal) videoLokal.pause();
             const tegak = !!drive || link.includes('/shorts/');
             videoLuar.classList.toggle('aspect-video', !tegak);
             videoLuar.classList.toggle('aspect-[9/16]', tegak);
+            videoLuar.classList.toggle('max-w-xs', tegak);
+            videoLuar.classList.toggle('mx-auto', tegak);
+            videoLuar.classList.toggle('block', tegak);
             videoLuar.hidden = !src;
             if (videoLuar.dataset.asal !== src) {
                 videoLuar.dataset.asal = src;
@@ -1040,7 +1068,7 @@ Mohon info ketersediaan jaringan/ODP dan jadwal survei. Terima kasih!`;
         muatSel();
         document.addEventListener('visibilitychange', () => { if (!document.hidden) muatSel(); });
     </script>
-    <button id="botBuka" type="button" class="fixed bottom-20 right-4 z-40 px-4 py-3 rounded-full bg-brand-600 text-white text-sm font-semibold shadow-lg">Tanya GT-NET</button>
+    <button id="botBuka" type="button" aria-label="Tanya GT-NET" title="Tanya GT-NET" class="fixed bottom-20 right-4 z-40 h-16 w-16 rounded-full bg-brand-600 text-3xl shadow-lg"><span aria-hidden="true">🤖</span></button>
     <div id="botKotak" hidden role="dialog" aria-label="Jawab otomatis GT-NET" class="fixed inset-x-3 bottom-3 z-50 max-w-md mx-auto rounded-2xl bg-white border border-slate-300 shadow-2xl">
         <div class="flex items-center justify-between px-4 py-3 bg-brand-600 text-white rounded-t-2xl">
             <strong>Jawab otomatis GT-NET</strong>
@@ -1058,11 +1086,11 @@ Mohon info ketersediaan jaringan/ODP dan jadwal survei. Terima kasih!`;
         // Jawaban otomatis. Urutan penting: topik yang lebih khusus ditaruh di atas.
         const topik = [
             ['LOS merah', /\blos\b|lampu merah/, 'Lampu LOS merah berarti sinyal fiber tidak masuk. Jangan menekuk atau membongkar kabel. Silakan lapor gangguan.', '#lapor', 'Lapor gangguan'],
-            ['Internet mati', /mati|putus|gangguan|tidak (bisa|konek|nyambung)|(ga|gak|nggak) (bisa|konek|nyambung)/, 'Cabut adaptor modem, tunggu 30 detik, pasang lagi, lalu tunggu sekitar 3 menit. Jika masih mati, lapor gangguan.', '#lapor', 'Lapor gangguan'],
-            ['Internet lemot', /lemot|lambat|lelet|lag/, 'Dekatkan HP ke modem, putuskan perangkat yang tidak dipakai, lalu restart modem. Setelah itu cek kecepatan.', '#kecepatan', 'Cek kecepatan'],
+            ['Internet mati', /\bmati|putus|gangguan|tidak (bisa|konek|nyambung)|(ga|gak|nggak) (bisa|konek|nyambung)/, 'Cabut adaptor modem, tunggu 30 detik, pasang lagi, lalu tunggu sekitar 3 menit. Jika masih mati, lapor gangguan.', '#lapor', 'Lapor gangguan'],
+            ['Internet lemot', /lemot|lambat|lelet|\blag\b|nge-?lag/, 'Dekatkan HP ke modem, putuskan perangkat yang tidak dipakai, lalu restart modem. Setelah itu cek kecepatan.', '#kecepatan', 'Cek kecepatan'],
             ['Ganti sandi', /sandi|password|kata kunci/, 'Kirim permintaan ganti sandi ke admin lewat WhatsApp.', '#sandi', 'Ganti sandi WiFi'],
             ['Cara bayar', /bayar|tagihan|qris|dana|rekening|transfer/, 'QRIS, nomor pembayaran, dan konfirmasi ada di bagian Pembayaran.', '#bayar', 'Buka Pembayaran'],
-            ['Naik paket', /naik|upgrade|tambah kecepatan/, 'Pilih paket yang diinginkan, lalu kirim permintaan ke admin.', '#kecepatan', 'Naik paket'],
+            ['Naik paket', /naik|upgrade|tambah kecepatan/, 'Pilih paket yang diinginkan, lalu kirim permintaan ke admin.', '#naik-paket', 'Naik paket'],
             ['Harga paket', /harga|paket|biaya|berapa|mbps/, '10 Mbps Rp100.000, 30 Mbps Rp200.000, 50 Mbps Rp300.000 per bulan. Sudah termasuk pajak.', '#paket', 'Lihat paket'],
             ['Pasang baru', /pasang|daftar|langganan/, 'Pemasangan gratis biaya instalasi. Isi formulir pendaftaran, nanti admin mengecek jaringan dan jadwal survei.', '#daftar', 'Daftar'],
             ['Info terbaru', /info|pengumuman|jadwal|perbaikan/, 'Info terbaru ada di bagian Pengumuman.', '#pengumuman', 'Buka Pengumuman']
@@ -1125,5 +1153,24 @@ Mohon info ketersediaan jaringan/ODP dan jadwal survei. Terima kasih!`;
             });
         })();
     </script>
+<script>
+(function(){
+  var ids=['paket','naik-paket','wilayah','daftar','kecepatan','panduan','lapor','bayar','sandi'];
+  window.bukaFitur=function(id){
+    if(ids.indexOf(id)<0)return;
+    ids.forEach(function(x){var el=document.getElementById(x);if(el)el.style.display=(x===id||(id==='paket'&&x==='naik-paket'))?'':'none';});
+  };
+  bukaFitur('paket');
+  ids.forEach(function(x){var el=document.getElementById(x);if(el)el.style.display='none';});
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1);if(ids.indexOf(id)<0)return;
+    e.preventDefault();bukaFitur(id);
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+  },true);
+  var awal=location.hash.slice(1);
+  if(ids.indexOf(awal)>=0){bukaFitur(awal);document.getElementById(awal).scrollIntoView();}
+})();
+</script>
 </body>
 </html>
